@@ -1,1 +1,1 @@
-Welcome to the Development-doc wiki!
+Welcome to the document wiki!
